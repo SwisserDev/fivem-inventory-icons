@@ -7,8 +7,8 @@
     "qbcore-framework/qb-core shared/items.lua (item names + labels)",
     "qbcore-framework/qb-inventory html/images (filename conventions)"
   ],
-  "brandPolicy": "No real trademarks. Real-world brands are replaced with lore-friendly GTA equivalents (Cola -> kurkakola, energy drink -> generic can). No named firearms.",
-  "iconCount": 232,
+  "brandPolicy": "No real trademarks. Real-world brands are replaced with lore-friendly GTA equivalents (Cola -> kurkakola, energy drink -> generic can). Weapon labels use in-game names.",
+  "iconCount": 340,
   "categories": {
     "food": {
       "label": "Food",
@@ -1005,6 +1005,443 @@
         {
           "file": "firework",
           "label": "Firework"
+        }
+      ]
+    },
+    "weapons": {
+      "label": "Weapons and equipment",
+      "items": [
+        {
+          "file": "weapon_pistol",
+          "label": "Pistol"
+        },
+        {
+          "file": "weapon_assaultrifle",
+          "label": "Assault Rifle"
+        },
+        {
+          "file": "weapon_raypistol",
+          "label": "Up-n-Atomizer"
+        },
+        {
+          "file": "weapon_knife",
+          "label": "Knife"
+        },
+        {
+          "file": "weapon_grenade",
+          "label": "Grenade"
+        },
+        {
+          "file": "weapon_advancedrifle",
+          "label": "Advanced Rifle"
+        },
+        {
+          "file": "weapon_appistol",
+          "label": "AP Pistol"
+        },
+        {
+          "file": "weapon_assaultrifle_mk2",
+          "label": "Assault Rifle Mk II"
+        },
+        {
+          "file": "weapon_assaultshotgun",
+          "label": "Assault Shotgun"
+        },
+        {
+          "file": "weapon_assaultsmg",
+          "label": "Assault SMG"
+        },
+        {
+          "file": "weapon_autoshotgun",
+          "label": "Sweeper Shotgun"
+        },
+        {
+          "file": "weapon_bat",
+          "label": "Baseball Bat"
+        },
+        {
+          "file": "weapon_battleaxe",
+          "label": "Battle Axe"
+        },
+        {
+          "file": "weapon_battlerifle",
+          "label": "Battle Rifle"
+        },
+        {
+          "file": "weapon_bottle",
+          "label": "Bottle"
+        },
+        {
+          "file": "weapon_bullpuprifle",
+          "label": "Bullpup Rifle"
+        },
+        {
+          "file": "weapon_bullpuprifle_mk2",
+          "label": "Bullpup Rifle Mk II"
+        },
+        {
+          "file": "weapon_bullpupshotgun",
+          "label": "Bullpup Shotgun"
+        },
+        {
+          "file": "weapon_candycane",
+          "label": "Candy Cane"
+        },
+        {
+          "file": "weapon_carbinerifle",
+          "label": "Carbine Rifle"
+        },
+        {
+          "file": "weapon_carbinerifle_mk2",
+          "label": "Carbine Rifle Mk II"
+        },
+        {
+          "file": "weapon_ceramicpistol",
+          "label": "Ceramic Pistol"
+        },
+        {
+          "file": "weapon_combatmg",
+          "label": "Combat MG"
+        },
+        {
+          "file": "weapon_combatpdw",
+          "label": "Combat PDW"
+        },
+        {
+          "file": "weapon_combatpistol",
+          "label": "Combat Pistol"
+        },
+        {
+          "file": "weapon_combatshotgun",
+          "label": "Combat Shotgun"
+        },
+        {
+          "file": "weapon_compactrifle",
+          "label": "Compact Rifle"
+        },
+        {
+          "file": "weapon_crowbar",
+          "label": "Crowbar"
+        },
+        {
+          "file": "weapon_dagger",
+          "label": "Antique Cavalry Dagger"
+        },
+        {
+          "file": "weapon_dbshotgun",
+          "label": "Double Barrel Shotgun"
+        },
+        {
+          "file": "weapon_doubleaction",
+          "label": "Double-Action Revolver"
+        },
+        {
+          "file": "weapon_emplauncher",
+          "label": "Compact EMP Launcher"
+        },
+        {
+          "file": "weapon_flaregun",
+          "label": "Flare Gun"
+        },
+        {
+          "file": "weapon_flashlight",
+          "label": "Flashlight"
+        },
+        {
+          "file": "weapon_gadgetpistol",
+          "label": "Perico Pistol"
+        },
+        {
+          "file": "weapon_golfclub",
+          "label": "Golf Club"
+        },
+        {
+          "file": "weapon_grenadelauncher",
+          "label": "Grenade Launcher"
+        },
+        {
+          "file": "weapon_gusenberg",
+          "label": "Gusenberg Sweeper"
+        },
+        {
+          "file": "weapon_hammer",
+          "label": "Hammer"
+        },
+        {
+          "file": "weapon_hatchet",
+          "label": "Hatchet"
+        },
+        {
+          "file": "weapon_heavypistol",
+          "label": "Heavy Pistol"
+        },
+        {
+          "file": "weapon_heavyrifle",
+          "label": "Heavy Rifle"
+        },
+        {
+          "file": "weapon_heavyshotgun",
+          "label": "Heavy Shotgun"
+        },
+        {
+          "file": "weapon_heavysniper",
+          "label": "Heavy Sniper"
+        },
+        {
+          "file": "weapon_knuckle",
+          "label": "Knuckle Duster"
+        },
+        {
+          "file": "weapon_machete",
+          "label": "Machete"
+        },
+        {
+          "file": "weapon_machinepistol",
+          "label": "Machine Pistol"
+        },
+        {
+          "file": "weapon_marksmanpistol",
+          "label": "Marksman Pistol"
+        },
+        {
+          "file": "weapon_marksmanrifle_mk2",
+          "label": "Marksman Rifle Mk II"
+        },
+        {
+          "file": "weapon_mg",
+          "label": "MG"
+        },
+        {
+          "file": "weapon_microsmg",
+          "label": "Micro SMG"
+        },
+        {
+          "file": "weapon_militaryrifle",
+          "label": "Military Rifle"
+        },
+        {
+          "file": "weapon_minigun",
+          "label": "Minigun"
+        },
+        {
+          "file": "weapon_minismg",
+          "label": "Mini SMG"
+        },
+        {
+          "file": "weapon_musket",
+          "label": "Musket"
+        },
+        {
+          "file": "weapon_navyrevolver",
+          "label": "Navy Revolver"
+        },
+        {
+          "file": "weapon_nightstick",
+          "label": "Nightstick"
+        },
+        {
+          "file": "weapon_pistol50",
+          "label": "Pistol .50"
+        },
+        {
+          "file": "weapon_pistolxm3",
+          "label": "WM 29 Pistol"
+        },
+        {
+          "file": "weapon_pistol_mk2",
+          "label": "Pistol Mk II"
+        },
+        {
+          "file": "weapon_poolcue",
+          "label": "Pool Cue"
+        },
+        {
+          "file": "weapon_precisionrifle",
+          "label": "Precision Rifle"
+        },
+        {
+          "file": "weapon_pumpshotgun",
+          "label": "Pump Shotgun"
+        },
+        {
+          "file": "weapon_pumpshotgun_mk2",
+          "label": "Pump Shotgun Mk II"
+        },
+        {
+          "file": "weapon_railgun",
+          "label": "Railgun"
+        },
+        {
+          "file": "weapon_railgunxm3",
+          "label": "Railgun (Drug Wars)"
+        },
+        {
+          "file": "weapon_raycarbine",
+          "label": "Unholy Hellbringer"
+        },
+        {
+          "file": "weapon_rayminigun",
+          "label": "Widowmaker"
+        },
+        {
+          "file": "weapon_revolver",
+          "label": "Heavy Revolver"
+        },
+        {
+          "file": "weapon_revolver_mk2",
+          "label": "Heavy Revolver Mk II"
+        },
+        {
+          "file": "weapon_sawnoffshotgun",
+          "label": "Sawed-Off Shotgun"
+        },
+        {
+          "file": "weapon_smg",
+          "label": "SMG"
+        },
+        {
+          "file": "weapon_smg_mk2",
+          "label": "SMG Mk II"
+        },
+        {
+          "file": "weapon_sniperrifle",
+          "label": "Sniper Rifle"
+        },
+        {
+          "file": "weapon_snowlauncher",
+          "label": "Snowball Launcher"
+        },
+        {
+          "file": "weapon_snspistol",
+          "label": "SNS Pistol"
+        },
+        {
+          "file": "weapon_snspistol_mk2",
+          "label": "SNS Pistol Mk II"
+        },
+        {
+          "file": "weapon_specialcarbine",
+          "label": "Special Carbine"
+        },
+        {
+          "file": "weapon_specialcarbine_mk2",
+          "label": "Special Carbine Mk II"
+        },
+        {
+          "file": "weapon_stone_hatchet",
+          "label": "Stone Hatchet"
+        },
+        {
+          "file": "weapon_stungun",
+          "label": "Stun Gun"
+        },
+        {
+          "file": "weapon_switchblade",
+          "label": "Switchblade"
+        },
+        {
+          "file": "weapon_tacticalrifle",
+          "label": "Service Carbine"
+        },
+        {
+          "file": "weapon_tecpistol",
+          "label": "Tactical SMG"
+        },
+        {
+          "file": "weapon_vintagepistol",
+          "label": "Vintage Pistol"
+        },
+        {
+          "file": "weapon_wrench",
+          "label": "Pipe Wrench"
+        },
+        {
+          "file": "weapon_acidpackage",
+          "label": "Acid Package"
+        },
+        {
+          "file": "weapon_ball",
+          "label": "Ball"
+        },
+        {
+          "file": "weapon_briefcase",
+          "label": "Black briefcase"
+        },
+        {
+          "file": "weapon_briefcase_02",
+          "label": "Silver briefcase"
+        },
+        {
+          "file": "weapon_briefcase_03",
+          "label": "Brown briefcase"
+        },
+        {
+          "file": "weapon_bzgas",
+          "label": "BZ Gas"
+        },
+        {
+          "file": "weapon_digiscanner",
+          "label": "Digital scanner"
+        },
+        {
+          "file": "weapon_fertilizercan",
+          "label": "Fertilizer Can"
+        },
+        {
+          "file": "weapon_fireextinguisher",
+          "label": "Fire Extinguisher"
+        },
+        {
+          "file": "weapon_flare",
+          "label": "Flare"
+        },
+        {
+          "file": "weapon_garbagebag",
+          "label": "Garbage bag"
+        },
+        {
+          "file": "weapon_grenadelauncher_smoke",
+          "label": "Tear Gas Launcher"
+        },
+        {
+          "file": "weapon_hackingdevice",
+          "label": "Hacking Device"
+        },
+        {
+          "file": "weapon_handcuffs",
+          "label": "Handcuffs"
+        },
+        {
+          "file": "weapon_hazardcan",
+          "label": "Hazardous Jerry Can"
+        },
+        {
+          "file": "weapon_metaldetector",
+          "label": "Metal detector"
+        },
+        {
+          "file": "weapon_newspaper",
+          "label": "Newspaper"
+        },
+        {
+          "file": "weapon_petrolcan",
+          "label": "Jerry Can"
+        },
+        {
+          "file": "weapon_smokegrenade",
+          "label": "Tear Gas"
+        },
+        {
+          "file": "weapon_snowball",
+          "label": "Snowball"
+        },
+        {
+          "file": "weapon_strickler",
+          "label": "El Strickler"
+        },
+        {
+          "file": "weapon_tranquilizer",
+          "label": "Tranquilizer dart rifle"
         }
       ]
     }

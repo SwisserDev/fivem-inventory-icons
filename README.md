@@ -2,8 +2,8 @@
 
 # FiveM Inventory Icons
 
-232 inventory item icons in one consistent 3D style, on transparent
-backgrounds, across 14 categories. Free for anything including commercial
+340 inventory item icons in one consistent 3D style, on transparent
+backgrounds, across 15 categories. Free for anything including commercial
 servers. CC0, no credit required.
 
 Filenames follow the qb-core `shared/items.lua` naming, so most items match an
@@ -17,9 +17,11 @@ generate it there in about 15 seconds.
 
 ## Download
 
+The current branch includes 108 new weapon and equipment icons. [Download the current collection](https://github.com/SwisserDev/fivem-inventory-icons/archive/refs/heads/main.zip) to get them in all three formats. The v1.0 archives below contain the original collection.
+
 | | | |
 | --- | --- | --- |
-| **Everything** | 232 icons | [`swisserai-fivem-inventory-icons-v1.0.zip`](https://github.com/SwisserDev/fivem-inventory-icons/releases/download/v1.0/swisserai-fivem-inventory-icons-v1.0.zip) |
+| **Original v1.0 pack** | 232 icons | [`swisserai-fivem-inventory-icons-v1.0.zip`](https://github.com/SwisserDev/fivem-inventory-icons/releases/download/v1.0/swisserai-fivem-inventory-icons-v1.0.zip) |
 
 Or grab a single category:
 
@@ -71,6 +73,15 @@ For a custom item, point its `image` field at the matching filename.
 
 ## What's in it
 
+
+<details>
+<summary><b>Weapons and equipment</b> (108 icons)</summary>
+
+![Weapons and equipment](preview/weapons.png)
+
+`weapon_pistol` · `weapon_assaultrifle` · `weapon_raypistol` · `weapon_knife` · `weapon_grenade` · `weapon_advancedrifle` · `weapon_appistol` · `weapon_assaultrifle_mk2` · `weapon_assaultshotgun` · `weapon_assaultsmg` · `weapon_autoshotgun` · `weapon_bat` · `weapon_battleaxe` · `weapon_battlerifle` · `weapon_bottle` · `weapon_bullpuprifle` · `weapon_bullpuprifle_mk2` · `weapon_bullpupshotgun` · `weapon_candycane` · `weapon_carbinerifle` · `weapon_carbinerifle_mk2` · `weapon_ceramicpistol` · `weapon_combatmg` · `weapon_combatpdw` · `weapon_combatpistol` · `weapon_combatshotgun` · `weapon_compactrifle` · `weapon_crowbar` · `weapon_dagger` · `weapon_dbshotgun` · `weapon_doubleaction` · `weapon_emplauncher` · `weapon_flaregun` · `weapon_flashlight` · `weapon_gadgetpistol` · `weapon_golfclub` · `weapon_grenadelauncher` · `weapon_gusenberg` · `weapon_hammer` · `weapon_hatchet` · `weapon_heavypistol` · `weapon_heavyrifle` · `weapon_heavyshotgun` · `weapon_heavysniper` · `weapon_knuckle` · `weapon_machete` · `weapon_machinepistol` · `weapon_marksmanpistol` · `weapon_marksmanrifle_mk2` · `weapon_mg` · `weapon_microsmg` · `weapon_militaryrifle` · `weapon_minigun` · `weapon_minismg` · `weapon_musket` · `weapon_navyrevolver` · `weapon_nightstick` · `weapon_pistol50` · `weapon_pistolxm3` · `weapon_pistol_mk2` · `weapon_poolcue` · `weapon_precisionrifle` · `weapon_pumpshotgun` · `weapon_pumpshotgun_mk2` · `weapon_railgun` · `weapon_railgunxm3` · `weapon_raycarbine` · `weapon_rayminigun` · `weapon_revolver` · `weapon_revolver_mk2` · `weapon_sawnoffshotgun` · `weapon_smg` · `weapon_smg_mk2` · `weapon_sniperrifle` · `weapon_snowlauncher` · `weapon_snspistol` · `weapon_snspistol_mk2` · `weapon_specialcarbine` · `weapon_specialcarbine_mk2` · `weapon_stone_hatchet` · `weapon_stungun` · `weapon_switchblade` · `weapon_tacticalrifle` · `weapon_tecpistol` · `weapon_vintagepistol` · `weapon_wrench` · `weapon_acidpackage` · `weapon_ball` · `weapon_briefcase` · `weapon_briefcase_02` · `weapon_briefcase_03` · `weapon_bzgas` · `weapon_digiscanner` · `weapon_fertilizercan` · `weapon_fireextinguisher` · `weapon_flare` · `weapon_garbagebag` · `weapon_grenadelauncher_smoke` · `weapon_hackingdevice` · `weapon_handcuffs` · `weapon_hazardcan` · `weapon_metaldetector` · `weapon_newspaper` · `weapon_petrolcan` · `weapon_smokegrenade` · `weapon_snowball` · `weapon_strickler` · `weapon_tranquilizer`
+
+</details>
 
 <details>
 <summary><b>Food</b> (22 icons)</summary>
@@ -207,7 +218,7 @@ size. A prompt alone doesn't get you that.
 
 No real-world trademarks are depicted. Where an item would normally reference a
 brand, it uses a generic or GTA-lore equivalent: a plain red can instead of a
-named cola, no named firearms.
+named cola, in-game names for weapons.
 
 ## License
 
